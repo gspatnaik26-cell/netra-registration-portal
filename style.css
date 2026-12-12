@@ -1,0 +1,506 @@
+
+/* ==============================
+   1. BASIC SETTINGS
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f4f2e9;
+    color: #26372d;
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+}
+
+
+/* ==============================
+   2. HEADER
+============================== */
+
+.header {
+    min-height: 85px;
+    padding: 15px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #fffefa;
+    border-bottom: 1px solid #deded2;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand-mark {
+    width: 43px;
+    height: 43px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #294b39;
+    color: #ffffff;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    border-radius: 4px;
+}
+
+.brand-name h1 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    letter-spacing: 3px;
+    color: #294b39;
+}
+
+.brand-name p {
+    font-size: 9px;
+    letter-spacing: 1.3px;
+    color: #7d857c;
+    margin-top: 3px;
+}
+
+.header-note {
+    color: #7a8278;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+
+/* ==============================
+   3. MAIN LAYOUT
+============================== */
+
+.main-container {
+    max-width: 1120px;
+    min-height: 650px;
+    margin: 55px auto;
+    padding: 0 25px;
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 65px;
+    align-items: center;
+}
+
+
+/* ==============================
+   4. INTRODUCTION SECTION
+============================== */
+
+.intro-section {
+    padding: 25px 10px;
+}
+
+.eyebrow {
+    color: #71816e;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.intro-section h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 52px;
+    line-height: 1.13;
+    font-weight: normal;
+    color: #294b39;
+}
+
+.intro-line {
+    width: 55px;
+    height: 3px;
+    background: #b28d56;
+    margin: 27px 0;
+}
+
+.intro-description {
+    max-width: 380px;
+    color: #72786f;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+.info-block {
+    display: flex;
+    align-items: flex-start;
+    gap: 17px;
+    margin-bottom: 25px;
+}
+
+.info-number {
+    font-family: Georgia, serif;
+    font-size: 19px;
+    color: #a48a5e;
+}
+
+.info-block h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 17px;
+    font-weight: normal;
+    color: #294b39;
+    margin-bottom: 5px;
+}
+
+.info-block p {
+    font-size: 12px;
+    color: #858980;
+    line-height: 1.6;
+}
+
+.intro-footer {
+    margin-top: 45px;
+    padding-top: 18px;
+    border-top: 1px solid #d8d9ce;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    color: #8b9085;
+}
+
+
+/* ==============================
+   5. REGISTRATION PANEL
+============================== */
+
+.registration-section {
+    background: #fffefa;
+    padding: 40px;
+    border: 1px solid #e2e1d7;
+    border-radius: 5px;
+    box-shadow: 0 8px 25px rgba(35, 55, 40, 0.05);
+}
+
+.form-heading {
+    margin-bottom: 30px;
+}
+
+.form-heading h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 31px;
+    font-weight: normal;
+    color: #294b39;
+    margin-bottom: 10px;
+}
+
+.form-heading > p:last-child {
+    color: #858980;
+    font-size: 12px;
+}
+
+
+/* ==============================
+   6. FORM FIELDS
+============================== */
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 19px;
+}
+
+.form-group label {
+    font-size: 12px;
+    font-weight: bold;
+    color: #39483d;
+    margin-bottom: 9px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #d9ddd3;
+    border-radius: 3px;
+    background: #fbfbf7;
+    color: #29392e;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.form-group input::placeholder {
+    color: #a5aaa1;
+}
+
+.form-group input:focus {
+    border-color: #55765f;
+    background: #ffffff;
+}
+
+.form-group input.invalid {
+    border-color: #bd5c50;
+}
+
+.form-group input.valid {
+    border-color: #557e60;
+}
+
+.error {
+    color: #bd5c50;
+    font-size: 10px;
+    margin-top: 6px;
+    min-height: 12px;
+}
+
+
+/* ==============================
+   7. PASSWORD REQUIREMENTS
+============================== */
+
+.password-requirements {
+    background: #f5f5ed;
+    border-left: 3px solid #9aa88d;
+    padding: 15px 18px;
+    margin: 22px 0;
+}
+
+.password-requirements p {
+    color: #465447;
+    font-size: 11px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.password-requirements ul {
+    list-style: none;
+}
+
+.password-requirements li {
+    color: #bd5c50;
+    font-size: 11px;
+    margin-bottom: 7px;
+    padding-left: 20px;
+    position: relative;
+    transition: color 0.25s ease;
+}
+
+.password-requirements li::before {
+    content: "○";
+    position: absolute;
+    left: 0;
+}
+
+/* Requirement successfully completed */
+
+.password-requirements li.completed {
+    color: #36734a;
+    text-decoration: line-through;
+}
+
+.password-requirements li.completed::before {
+    content: "✓";
+    font-weight: bold;
+}
+
+
+/* ==============================
+   8. PASSWORD STRENGTH
+============================== */
+
+.password-strength {
+    margin-top: 10px;
+}
+
+.strength-header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 10px;
+    margin-bottom: 8px;
+    color: #858980;
+}
+
+#strength-text {
+    font-weight: bold;
+}
+
+.strength-bar {
+    width: 100%;
+    height: 5px;
+    background: #e3e3da;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#strength-fill {
+    width: 0%;
+    height: 100%;
+    background: transparent;
+    transition: width 0.3s, background 0.3s;
+}
+
+/* ==============================
+   8. SUBMIT BUTTON
+============================== */
+
+#submit-button {
+    width: 100%;
+    background: #294b39;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    transition: background 0.2s;
+}
+
+#submit-button:hover {
+    background: #1d392a;
+}
+
+#submit-button span {
+    font-size: 17px;
+}
+
+#submit-button:focus-visible {
+    outline: 2px solid #a48a5e;
+    outline-offset: 3px;
+}
+
+#form-message {
+    margin-top: 15px;
+    text-align: center;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.success-message {
+    color: #36734a;
+}
+
+.error-message {
+    color: #bd5c50;
+}
+
+
+/* ==============================
+   9. FORM BOTTOM
+============================== */
+
+.form-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 30px;
+    padding-top: 18px;
+    border-top: 1px solid #e5e5dc;
+}
+
+.form-bottom span {
+    font-size: 9px;
+    letter-spacing: 1px;
+    color: #999d92;
+}
+
+
+/* ==============================
+   10. FOOTER
+============================== */
+
+.footer {
+    text-align: center;
+    padding: 25px 15px;
+    border-top: 1px solid #deded2;
+    background: #fffefa;
+}
+
+.footer p {
+    font-size: 10px;
+    color: #898f84;
+    margin-bottom: 7px;
+}
+
+
+/* ==============================
+   11. RESPONSIVE DESIGN
+============================== */
+
+@media (max-width: 850px) {
+
+    .main-container {
+        gap: 35px;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .intro-section h2 {
+        font-size: 42px;
+    }
+
+    .registration-section {
+        padding: 28px;
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .header {
+        padding: 15px 5%;
+    }
+
+    .header-note {
+        font-size: 8px;
+    }
+
+    .main-container {
+        display: flex;
+        flex-direction: column;
+        margin: 25px auto;
+        padding: 0 18px;
+        gap: 20px;
+    }
+
+    .intro-section {
+        width: 100%;
+        padding: 20px 5px;
+    }
+
+    .intro-section h2 {
+        font-size: 40px;
+    }
+
+    .intro-description {
+        max-width: 100%;
+    }
+
+    .intro-footer {
+        margin-top: 25px;
+    }
+
+    .registration-section {
+        width: 100%;
+        padding: 25px 20px;
+    }
+
+    .form-heading h2 {
+        font-size: 27px;
+    }
+
+    .footer {
+        margin-top: 25px;
+    }
+
+}
+
+@media (max-width: 350px) {
+
+    .header-note {
+        display: none;
+    }
+
+    .form-bottom {
+        flex-direction: column;
+    }
+
+}

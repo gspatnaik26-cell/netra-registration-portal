@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NETRA | Create Account</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+
+        <div class="brand">
+            <div class="brand-mark">N</div>
+
+            <div class="brand-name">
+                <h1>NETRA</h1>
+                <p>ROBOT MISSION CONTROL</p>
+            </div>
+        </div>
+
+        <div class="header-note">
+            CAMPUS ROVER NETWORK
+        </div>
+
+    </header>
+
+
+    <main class="main-container">
+
+        <!-- LEFT INTRODUCTION SECTION -->
+
+        <section class="intro-section">
+
+            <p class="eyebrow">WELCOME TO NETRA</p>
+
+            <h2>
+                One account.<br>
+                A connected<br>
+                campus.
+            </h2>
+
+            <div class="intro-line"></div>
+
+            <p class="intro-description">
+                Create your account to access the NETRA
+                Robot Mission Control platform and stay
+                connected with autonomous campus rover
+                operations.
+            </p>
+
+            <div class="info-block">
+
+                <span class="info-number">01</span>
+
+                <div>
+                    <h3>Fleet Monitoring</h3>
+                    <p>Keep track of rover activities and status.</p>
+                </div>
+
+            </div>
+
+            <div class="info-block">
+
+                <span class="info-number">02</span>
+
+                <div>
+                    <h3>Mission Control</h3>
+                    <p>Access the campus rover management system.</p>
+                </div>
+
+            </div>
+
+            <div class="info-block">
+
+                <span class="info-number">03</span>
+
+                <div>
+                    <h3>Live Information</h3>
+                    <p>Stay informed about rover performance.</p>
+                </div>
+
+            </div>
+
+            <div class="intro-footer">
+                TECHNOLOGY FOR A SMARTER CAMPUS
+            </div>
+
+        </section>
+
+
+        <!-- RIGHT REGISTRATION SECTION -->
+
+        <section class="registration-section">
+
+            <div class="form-heading">
+
+                <p class="eyebrow">ACCOUNT REGISTRATION</p>
+
+                <h2>Create your account</h2>
+
+                <p>
+                    Fill in your details below to get started.
+                </p>
+
+            </div>
+
+
+            <form id="registration-form" novalidate>
+
+                <!-- USERNAME -->
+
+                <div class="form-group">
+
+                    <label for="username">Username</label>
+
+                    <input
+                        type="text"
+                        id="username"
+                        placeholder="Enter your username"
+                        autocomplete="username"
+                        required
+                    >
+
+                    <small id="username-error" class="error"></small>
+
+                </div>
+
+
+                <!-- EMAIL -->
+
+                <div class="form-group">
+
+                    <label for="email">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="name@example.com"
+                        autocomplete="email"
+                        required
+                    >
+
+                    <small id="email-error" class="error"></small>
+
+                </div>
+
+
+                
+        <!-- PASSWORD -->
+
+        <div class="form-group">
+
+            <label for="password">Password</label>
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Create a password"
+                autocomplete="new-password"
+                required
+            >
+
+            <small id="password-error" class="error"></small>
+
+            <!-- PASSWORD STRENGTH -->
+
+            <div class="password-strength">
+
+                <div class="strength-header">
+
+                    <span>Password strength</span>
+
+                    <span id="strength-text">Not entered</span>
+
+                </div>
+
+                <div class="strength-bar">
+
+                    <div id="strength-fill"></div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+                <!-- CONFIRM PASSWORD -->
+
+                <div class="form-group">
+
+                    <label for="confirm-password">Confirm Password</label>
+
+                    <input
+                        type="password"
+                        id="confirm-password"
+                        placeholder="Enter your password again"
+                        autocomplete="new-password"
+                        required
+                    >
+
+                    <small id="confirm-error" class="error"></small>
+
+                </div>
+
+
+                <!-- PASSWORD REQUIREMENTS -->
+
+                <div class="password-requirements">
+
+                    <p>Password requirements</p>
+
+                    <ul>
+                        <li id="req-length">At least 8 characters</li>
+                        <li id="req-uppercase">One uppercase letter</li>
+                        <li id="req-number">One number</li>
+                        <li id="req-special">One special symbol</li>
+                    </ul>
+
+                </div>
+
+
+                <!-- SUBMIT -->
+
+                <button type="submit" id="submit-button">
+                    Create Account
+                    <span>→</span>
+                </button>
+
+
+                <!-- FORM MESSAGE -->
+
+                <p id="form-message" aria-live="polite"></p>
+
+            </form>
+
+
+            <div class="form-bottom">
+                <span>NETRA</span>
+                <span>SECURE ACCOUNT REGISTRATION</span>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="footer">
+
+        <p>NETRA © 2026 | Robot Mission Control System</p>
+
+        <p>Autonomous Campus Rover Monitoring</p>
+
+    </footer>
+
+</body>
+</html>
